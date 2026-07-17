@@ -1,0 +1,208 @@
+:root { color-scheme: dark; }
+
+body, .kbnBody { background: #0b1020 !important; }
+
+.euiDataGrid,
+.euiDataGrid__controls,
+.euiDataGridHeader,
+.euiDataGridHeaderCell,
+.euiDataGridRowCell {
+  background-color: #101827 !important;
+  color: #e5e7eb !important;
+  border-color: #263449 !important;
+}
+
+.euiDataGrid__virtualizedHeader,
+.euiDataGridHeader,
+.euiDataGridHeaderCell,
+[data-test-subj*="dataGridHeader"],
+[data-test-subj*="discoverDocTableHeader"],
+[class*="dataGridHeader"],
+[class*="DataGridHeader"] {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 9990 !important;
+  background: #101827 !important;
+  box-shadow: 0 1px 0 #334155, 0 8px 24px rgba(0, 0, 0, .28) !important;
+}
+
+.euiDataGridRowCell,
+.euiDataGridRowCell__content,
+.euiDataGridCellContent {
+  color: #e5e7eb !important;
+}
+
+.euiButton,
+.euiButtonEmpty,
+.euiButtonIcon {
+  color: #60a5fa !important;
+}
+
+.uth-cell-actions {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  z-index: 99999;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0;
+  transition: opacity .12s ease;
+}
+
+.euiDataGridRowCell:hover .uth-cell-actions,
+.dscTable__cell:hover .uth-cell-actions,
+.kbnDocTable__cell:hover .uth-cell-actions,
+.kbnDocTable td:hover .uth-cell-actions,
+td:hover .uth-cell-actions,
+.uth-cell-actions:hover {
+  opacity: 1;
+}
+
+.uth-cell-action {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #00a7f7;
+  border-radius: 999px;
+  background: #111827;
+  color: #00a7f7;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font: 700 15px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .32);
+}
+
+.uth-cell-action:hover {
+  background: #082f49;
+  color: #e0f2fe;
+}
+
+.uth-cell-popover {
+  position: fixed;
+  z-index: 999999;
+  background: #1b1e27;
+  color: #e5e7eb;
+  border: 1px solid #303642;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .52);
+  overflow: hidden;
+}
+
+.uth-cell-popover-content {
+  margin: 0;
+  max-height: min(260px, 42vh);
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding: 18px 54px 18px 20px;
+  font: 17px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.uth-cell-popover-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  border: 0;
+  background: transparent;
+  color: #00a7f7;
+  font: 24px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.uth-cell-popover-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #303642;
+}
+
+.uth-cell-popover-actions button {
+  height: 64px;
+  border: 0;
+  background: #1b1e27;
+  color: #00a7f7;
+  cursor: pointer;
+  font: 700 17px/1 system-ui, sans-serif;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.uth-cell-popover-actions button + button {
+  border-left: 1px solid #303642;
+}
+
+.uth-cell-popover-actions button:hover {
+  background: #111827;
+}
+
+.uth-cell-popover-actions span {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #00a7f7;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uth-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: rgba(2, 6, 23, .78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+}
+
+.uth-modal {
+  width: min(1180px, 96vw);
+  height: min(760px, 92vh);
+  background: #0f172a;
+  color: #e5e7eb;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.uth-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #334155;
+  background: #111827;
+  font: 600 14px system-ui, sans-serif;
+}
+
+.uth-modal-actions { display: flex; gap: 8px; }
+
+.uth-modal-actions button {
+  border: 1px solid #475569;
+  background: #172033;
+  color: #e5e7eb;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.uth-modal-actions button:hover { background: #243047; }
+
+.uth-modal pre {
+  margin: 0;
+  padding: 16px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  flex: 1;
+  font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
